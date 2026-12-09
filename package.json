@@ -19,7 +19,7 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@itrium/palettes": "0.3.0",
+    "@itrium/palettes": "0.4.0",
     "@tauri-apps/api": "^2.12.5",
     "@tauri-apps/plugin-dialog": "^2.8.4"
   },
